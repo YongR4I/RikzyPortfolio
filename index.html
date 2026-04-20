@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmad Rizky | Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand magnetic">AR.</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="project-detail.html">Work</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <button class="menu-btn magnetic">Menu</button>
+    </nav>
+
+    <div class="overlay-menu">
+        <ul class="overlay-links">
+            <li><a href="index.html">Home.</a></li>
+            <li><a href="about.html">About.</a></li>
+            <li><a href="project-detail.html">Work.</a></li>
+            <li><a href="index.html#contact">Contact.</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <section id="home" class="hero container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="section-tag fade-up">Based in Indonesia</span>
+                    <h1 class="fade-up" style="transition-delay: 0.1s;">Ahmad Rizky</h1>
+                    <p class="hero-subtitle fade-up" style="transition-delay: 0.2s;">
+                        Sebuah Web Developer yang berfokus membangun website yang cepat, rapi, dan responsif menggunakan HTML, CSS, JavaScript, dan Laravel.
+                    </p>
+                    <div class="fade-up" style="transition-delay: 0.3s;">
+                        <a href="#projects" class="btn btn-primary magnetic">Lihat Portofolio</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper fade-up" style="transition-delay: 0.4s;">
+                    <img src="profile.jpg" alt="Foto Ahmad Rizky" class="hero-photo">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <span class="section-tag fade-up">01. Tentang Saya</span>
+            <div class="about-grid">
+                <div class="about-text fade-up">
+                    <p class="lead">Saya suka menciptakan tampilan web yang bersih dan memastikan kodenya mudah dirawat agar selalu optimal dan bisa diakses oleh siapa saja.</p>
+                    <a href="about.html" class="btn btn-outline magnetic">Kisah & Latar Belakang</a>
+                </div>
+                <div class="about-visual fade-up">
+                    <p>
+                        Web Developer dengan stack: <br>
+                        <strong>HTML, CSS, JavaScript, & Laravel.</strong><br><br>
+                        Fokus pada layout yang responsif di semua perangkat.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container">
+            <span class="section-tag fade-up">02. Proyek Pilihan</span>
+            <div class="projects-grid">
+                
+                <a href="project-detail.html" class="project-card fade-up">
+                    <div class="project-meta">
+                        <div class="project-info">
+                            <h3>Aplikasi E-Commerce</h3>
+                            <span class="project-tags">Laravel • MySQL • Bootstrap/CSS</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="project-detail.html" class="project-card fade-up">
+                    <div class="project-meta">
+                        <div class="project-info">
+                            <h3>Dashboard Admin Interaktif</h3>
+                            <span class="project-tags">HTML • CSS • Vanilla JavaScript</span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <div class="contact-box fade-up">
+                <span class="section-tag">03. Hubungi Saya</span>
+                <h2>Mari Bekerja Sama.</h2>
+                <p>Saya selalu terbuka untuk diskusi mengenai sistem web, proyek Laravel, atau sekadar ngobrol soal programming. Jangan ragu untuk menghubungi saya melalui Email atau WhatsApp.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap;">
+                    <a href="mailto:akutampan1117@gmail.com" class="btn btn-outline magnetic">akutampan1117@gmail.com</a>
+                    <a href="https://wa.me/6285893549477" target="_blank" class="btn btn-primary magnetic">WhatsApp: +62 858-9354-9477</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ahmad Rizky. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
